@@ -1,0 +1,22 @@
+{
+  "name": "minecraft-mod-folder-structure-creator",
+  "version": "1.0.0",
+  "description": "A script to simply generate the folder structure for a minecraft mod",
+  "bin": {
+    "create-mod": "index.js"
+  },
+  "keywords": [
+    "java",
+    "folder",
+    "structure"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://discord.com/jaghack/java-folder-structure"
+  },
+  "license": "MIT",
+  "author": "JagHack",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {}
+}
